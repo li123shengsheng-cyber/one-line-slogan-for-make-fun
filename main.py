@@ -64,7 +64,7 @@ CANDIDATES = [
     },
     {
         "line": "Build bold. Win bounties. Get paid.",
-        "agents": False,  # bounties and USDC, but no agents in it.
+        "agents": False,
         "prize": True,
         "triple": True,
         "alliteration": False,
